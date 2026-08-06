@@ -1,36 +1,146 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# NexaFlow
 
-## Getting Started
+A modern AI SaaS landing page built with **Next.js 16**, **React 19**, **TypeScript**, and **Tailwind CSS**.
 
-First, run the development server:
+Designed as a premium frontend project showcasing responsive layouts, smooth animations, clean UI, and modern web development practices.
+
+---
+## 🚀 Live Demo
+
+https://nexaflow-ai-workflow.vercel.app
+
+---
+
+## 📌 Features
+
+- Modern SaaS landing page
+- Fully responsive design
+- Premium UI/UX
+- Interactive hero section
+- Workflow section
+- Product showcase
+- Pricing plans
+- FAQ accordion
+- Call-to-action section
+- Professional footer
+- Smooth scrolling
+- Mobile navigation
+- Glassmorphism effects
+- Reusable component architecture
+
+---
+
+## 🛠 Tech Stack
+
+- Next.js 16
+- React 19
+- TypeScript
+- Tailwind CSS v4
+- Framer Motion
+- Lucide React
+- React Icons
+
+---
+
+## 📂 Folder Structure
+
+```text
+app/
+components/
+├── Hero/
+├── Navbar/
+├── Workflow/
+├── Showcase/
+├── Pricing/
+├── FAQ/
+├── CTA/
+└── Footer/
+```
+
+---
+
+## ⚡ Getting Started
+
+Clone the repository
+
+```bash
+git clone https://github.com/YOUR_USERNAME/nexaflow.git
+```
+
+Go into the project
+
+```bash
+cd nexaflow
+```
+
+Install dependencies
+
+```bash
+npm install
+```
+
+Start the development server
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```
+http://localhost:3000
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+---
 
-## Learn More
+## 📦 Production Build
 
-To learn more about Next.js, take a look at the following resources:
+```bash
+npm run build
+npm run start
+```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+---
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## 🎯 Purpose
 
-## Deploy on Vercel
+This project was built to demonstrate frontend development skills including:
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+- Responsive layouts
+- Component-based architecture
+- Modern UI design
+- Clean code organization
+- Animation and interaction
+- Performance-focused development
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+---
+
+## 📱 Responsive
+
+Optimized for:
+
+- Mobile
+- Tablet
+- Laptop
+- Desktop
+
+```
+public/
+screenshots/
+├── hero.png
+├── workflow.png
+├── pricing.png
+└── mobile.png
+```
+
+---
+
+## 📄 License
+
+This project is available for learning and portfolio purposes.
+
+---
+
+## 👨‍💻 Author
+
+**Mohammed Aaqieb**
